@@ -20,11 +20,12 @@ function App() {
         <Experience />
         <Education />
         <Contact />
+
         <footer className="border-t border-gray-800 bg-gray-950 py-6 text-center">
-  <p className="text-gray-500 text-sm">
-    © 2026 Prakash Chaurasiya. All rights reserved.
-  </p>
-</footer>
+          <p className="text-gray-500 text-sm">
+            © 2026 Prakash Chaurasiya. All rights reserved.
+          </p>
+        </footer>
       </main>
     </>
   )
