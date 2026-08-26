@@ -36,6 +36,23 @@ function Projects() {
       github:
         "https://github.com/prakashchaurasiya-25/Academic_Project",
     },
+
+    {
+  title: "Marvel Studio",
+  description:
+    "A full-stack photography studio website built with the MERN stack, featuring service showcase, gallery, online booking, customer enquiries, REST APIs, and MongoDB data persistence.",
+  tech: [
+    "React.js",
+    "Vite",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+  ],
+  type: "MERN Full Stack",
+  github:
+    "https://github.com/prakashchaurasiya-25/Marvel-Studio-mern",
+},
   ]
 
   return (
